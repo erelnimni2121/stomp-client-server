@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.log
+__pycache__/
+
+client/bin/
+server/target/
+*.o
+*.class
+*.jar
+*.db
+*.db-*
+client/data/summary*
